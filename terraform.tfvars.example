@@ -1,0 +1,9 @@
+# Copy this file to terraform.tfvars (which is gitignored) and edit values.
+# Example:
+#   cp terraform.tfvars.example terraform.tfvars
+
+aws_region                    = "us-east-1"
+name_prefix                   = "secbaseline"
+iam_password_min_length       = 14
+iam_password_max_age_days     = 90
+enable_security_hub_standards = true
