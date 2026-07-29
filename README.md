@@ -80,3 +80,17 @@ Read [LEARN.md](LEARN.md) first. It walks through every prerequisite (creating a
 - Findings forwarding to a SIEM (Splunk via Kinesis Firehose would be a great next step given my Splunk experience)
 
 Each of those is a natural follow-on project once the baseline is solid.
+
+## Deployment Screenshots
+
+### GuardDuty Enabled
+![GuardDuty Console](./images/guardduty-dashboard.png)
+
+### Security Hub Compliance
+![Security Hub Standards](./images/securityhub-overview.png)
+
+### CloudTrail Status Page
+![CloudTrail Status](./images/cloudtrail-trail-status-page.png)
+
+### Terminal Output of Terraform Apply
+![Terraform Output](./images/terminal-output-terraform-apply.png)
